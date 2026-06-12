@@ -1,0 +1,6 @@
+{
+  "name": "A1 EcoClean",
+  "description": "A modern and professional cleaning service website for A1 EcoClean featuring interactive before/after sliders, booking forms, and pristine service showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
